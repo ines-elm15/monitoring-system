@@ -1,0 +1,9 @@
+.env
+
+# Base de données locale
+*.db
+
+# Fichiers générés
+*.svg
+__pycache__/
+*.pyc
